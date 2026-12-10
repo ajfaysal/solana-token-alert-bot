@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# build output (bot CLI)
+dist/
+
+# secrets & local state
+.env
+.env.local
+.env*.local
+data/
+
+# misc
+*.log
+.DS_Store
